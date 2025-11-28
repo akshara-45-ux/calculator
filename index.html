@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<style>
+        .calc-box {
+            width: 420px;
+            border-radius: 20px;
+            padding: 20px;
+        }
+        input {
+            height: 60px;
+            font-size: 24px;
+            border-radius: 40px;
+            text-align: right;
+        }
+        button {
+            width: 65px;
+            margin: 5px;
+            font-size: 20px;
+            border-radius: 15px;
+        }
+
+.btn-pl
+{
+height:65px;
+width:140px;
+font-size:28px ;
+}
+
+    </style>
+
+
+</head>
+<body  class="bg-info">
+    <div class="row">
+       <div class="container d-flex justify-content-center mt-5"></div> 
+        <div class="col-4"></div>
+        
+    <div class="calc-box bg-dark text-white shadow">
+
+        <input  id="result" type="text" class= "form-control mb-3">
+ 
+ 
+
+  <div class="text-center">
+    <button onclick="displaynumber(7)" class="btn btn-light p-3 ">7</button>
+    <button onclick ="displaynumber(8) "class="btn btn-light  p-3 ">8</button>
+    <button  onclick="displaynumber(9)"class="btn btn-light p-3">9</button>
+    <button  onclick="displaynumber('-')"class="btn btn-warning  p-3 ">&#8722;</button>
+
+ </div>
+  
+  <div class="text-center">
+    <button onclick="displaynumber(4)" class="btn btn-light p-3 ">4</button>
+    <button  onclick="displaynumber(5)" class="btn btn-light  p-3">5</button>
+    <button  onclick="displaynumber(6)"class="btn btn-light  p-3">6</button>
+     <button onclick="displaynumber('*')" class="btn btn-warning  p-3">&#215;</button>
+
+ </div>
+  <div class="text-center">
+    <button onclick="displaynumber(1)" class="btn btn-light  p-3 ">1</button>
+    <button  onclick="displaynumber(2)"class="btn btn-light  p-3 ">2</button>
+    <button  onclick="displaynumber(3)"class="btn btn-light  p-3 ">3</button>
+ <button onclick="displaynumber('+')" class="btn btn-warning p-3">&#43;</button>
+
+ </div>
+  <div class="text-center">
+    <button onclick="displaynumber('00')" class="btn btn-light  p-3 ">00</button>
+    <button onclick="dispalynumber(0)" class="btn btn-light  p-3 ">0</button>
+    <button onclick="dispalynumber('.')" class="btn btn-light p-3 ">.</button>
+    <button  onclick="evaluateExp()"class="btn btn-warning p-3 ">&#61;</button>
+
+ </div>
+  <div class="text-center">
+    <button onclick="clearbox('clear')" class="btn btn-danger btn-pl  ms-2  ">AC</button>
+    <button onclick= " removelastitem()" class="btn btn-danger  p-3 ">&#9003;</button>
+    <button  onclick="dispalynumber() "class="btn btn-warning  p-3">&#247;</button>
+    
+
+ </div>
+  
+ </div>
+        <div class="col-4"></div>
+    </div>
+</div>
+
+
+</body>
+ <script src="./script.js"></script>   
+</html>
